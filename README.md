@@ -1,3 +1,7 @@
+<img src="./assets/onca/onca-banner.svg" width="100%" height="400" alt="Onça-pintada feita de 0 e 1 caminhando na Floresta Amazônica" />
+
+<br>
+
 # Hello, I'm Affonso Ruiz 👋
 
 💻 Software Engineer passionate about building scalable backend systems and cloud-native solutions.
